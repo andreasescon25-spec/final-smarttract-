@@ -1,0 +1,22 @@
+SMART TRACK - INFINITYFREE UPLOAD PACKAGE
+
+UPLOAD CONTENTS
+Upload everything inside this folder directly into InfinityFree's htdocs directory.
+Do not upload this folder as an extra nested folder. index.html should be directly in htdocs.
+
+DATABASE CONFIGURATION
+The backend/config.php file is already set to the database host, database name, and username shown in your InfinityFree screenshots.
+Before testing the website, edit backend/config.php and replace this placeholder:
+PASTE_YOUR_INFINITYFREE_MYSQL_PASSWORD_HERE
+with your actual MySQL password from InfinityFree. Keep the password private.
+
+DATABASE
+The database has already been imported in phpMyAdmin. This upload package intentionally excludes the .sql backup file.
+
+MAIN FILES
+- index.html, dashboard.html, cashflow.html, inventory.html, credit.html, reports.html, settings.html
+- assets/css and assets/js
+- backend/ PHP API files
+
+IMPORTANT
+This package was assembled from the previously saved SmartTrack project archive and has not been live-tested on InfinityFree. After uploading and setting the password, test registration/login and each page. The included backend has known scope limits: no retail checkout/sale_items or automatic stock deduction; cashier management, notifications, and backup tabs are display-only; reports summarize cashflow and outstanding credit rather than sales-ledger profit.
